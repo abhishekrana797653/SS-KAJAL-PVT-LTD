@@ -4,7 +4,8 @@
   "private": true,
   "description": "Luxury architectural decoration and interior-exterior design website for SS KAJAL KRAFT PVT. LTD. Built strictly with HTML5, CSS3, JavaScript, and TypeScript.",
   "scripts": {
-    "build": "tsc -p tsconfig.json",
-    "typecheck": "tsc --noEmit -p tsconfig.json"
+    "build": "echo Static site ready - pre-compiled js/main.js included",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "compile:ts": "tsc -p tsconfig.json"
   }
 }
